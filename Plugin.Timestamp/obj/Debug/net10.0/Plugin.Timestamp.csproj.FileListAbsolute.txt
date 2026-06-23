@@ -1,0 +1,11 @@
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Timestamp\bin\Debug\net10.0\Plugin.Timestamp.deps.json
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Timestamp\bin\Debug\net10.0\Plugin.Timestamp.dll
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Timestamp\bin\Debug\net10.0\Plugin.Timestamp.pdb
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Timestamp\obj\Debug\net10.0\Plugin.Timestamp.GeneratedMSBuildEditorConfig.editorconfig
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Timestamp\obj\Debug\net10.0\Plugin.Timestamp.AssemblyInfoInputs.cache
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Timestamp\obj\Debug\net10.0\Plugin.Timestamp.AssemblyInfo.cs
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Timestamp\obj\Debug\net10.0\Plugin.Timestamp.csproj.CoreCompileInputs.cache
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Timestamp\obj\Debug\net10.0\Plugin.Timestamp.dll
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Timestamp\obj\Debug\net10.0\refint\Plugin.Timestamp.dll
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Timestamp\obj\Debug\net10.0\Plugin.Timestamp.pdb
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Timestamp\obj\Debug\net10.0\ref\Plugin.Timestamp.dll

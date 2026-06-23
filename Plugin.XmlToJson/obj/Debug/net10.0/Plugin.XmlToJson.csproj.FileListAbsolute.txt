@@ -1,0 +1,11 @@
+D:\БГУИР\ООТПиСП\Lab5\Plugin.XmlToJson\bin\Debug\net10.0\Plugin.XmlToJson.deps.json
+D:\БГУИР\ООТПиСП\Lab5\Plugin.XmlToJson\bin\Debug\net10.0\Plugin.XmlToJson.dll
+D:\БГУИР\ООТПиСП\Lab5\Plugin.XmlToJson\bin\Debug\net10.0\Plugin.XmlToJson.pdb
+D:\БГУИР\ООТПиСП\Lab5\Plugin.XmlToJson\obj\Debug\net10.0\Plugin.XmlToJson.GeneratedMSBuildEditorConfig.editorconfig
+D:\БГУИР\ООТПиСП\Lab5\Plugin.XmlToJson\obj\Debug\net10.0\Plugin.XmlToJson.AssemblyInfoInputs.cache
+D:\БГУИР\ООТПиСП\Lab5\Plugin.XmlToJson\obj\Debug\net10.0\Plugin.XmlToJson.AssemblyInfo.cs
+D:\БГУИР\ООТПиСП\Lab5\Plugin.XmlToJson\obj\Debug\net10.0\Plugin.XmlToJson.csproj.CoreCompileInputs.cache
+D:\БГУИР\ООТПиСП\Lab5\Plugin.XmlToJson\obj\Debug\net10.0\Plugin.XmlToJson.dll
+D:\БГУИР\ООТПиСП\Lab5\Plugin.XmlToJson\obj\Debug\net10.0\refint\Plugin.XmlToJson.dll
+D:\БГУИР\ООТПиСП\Lab5\Plugin.XmlToJson\obj\Debug\net10.0\Plugin.XmlToJson.pdb
+D:\БГУИР\ООТПиСП\Lab5\Plugin.XmlToJson\obj\Debug\net10.0\ref\Plugin.XmlToJson.dll

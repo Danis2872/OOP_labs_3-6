@@ -1,0 +1,15 @@
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\bin\Debug\net8.0\MediaLibrary.exe
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\bin\Debug\net8.0\MediaLibrary.deps.json
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\bin\Debug\net8.0\MediaLibrary.runtimeconfig.json
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\bin\Debug\net8.0\MediaLibrary.dll
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\bin\Debug\net8.0\MediaLibrary.pdb
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\obj\Debug\net8.0\MediaLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\obj\Debug\net8.0\MediaLibrary.AssemblyInfoInputs.cache
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\obj\Debug\net8.0\MediaLibrary.AssemblyInfo.cs
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\obj\Debug\net8.0\MediaLibrary.csproj.CoreCompileInputs.cache
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\obj\Debug\net8.0\MediaLibrary.dll
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\obj\Debug\net8.0\refint\MediaLibrary.dll
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\obj\Debug\net8.0\MediaLibrary.pdb
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\obj\Debug\net8.0\MediaLibrary.genruntimeconfig.cache
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\obj\Debug\net8.0\ref\MediaLibrary.dll
+D:\БГУИР\ООТПиСП\Lab4\MediaLibrary\bin\Debug\net8.0\Plugins\Plugin.Newspaper.dll

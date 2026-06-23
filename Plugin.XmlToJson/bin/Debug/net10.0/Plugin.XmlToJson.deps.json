@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Plugin.XmlToJson/1.0.0": {
+        "runtime": {
+          "Plugin.XmlToJson.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Plugin.XmlToJson/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

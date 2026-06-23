@@ -1,0 +1,11 @@
+D:\БГУИР\ООТПиСП\Lab5\Plugin.GZipAdapter\bin\Debug\net10.0\Plugin.GZipAdapter.deps.json
+D:\БГУИР\ООТПиСП\Lab5\Plugin.GZipAdapter\bin\Debug\net10.0\Plugin.GZipAdapter.dll
+D:\БГУИР\ООТПиСП\Lab5\Plugin.GZipAdapter\bin\Debug\net10.0\Plugin.GZipAdapter.pdb
+D:\БГУИР\ООТПиСП\Lab5\Plugin.GZipAdapter\obj\Debug\net10.0\Plugin.GZipAdapter.GeneratedMSBuildEditorConfig.editorconfig
+D:\БГУИР\ООТПиСП\Lab5\Plugin.GZipAdapter\obj\Debug\net10.0\Plugin.GZipAdapter.AssemblyInfoInputs.cache
+D:\БГУИР\ООТПиСП\Lab5\Plugin.GZipAdapter\obj\Debug\net10.0\Plugin.GZipAdapter.AssemblyInfo.cs
+D:\БГУИР\ООТПиСП\Lab5\Plugin.GZipAdapter\obj\Debug\net10.0\Plugin.GZipAdapter.csproj.CoreCompileInputs.cache
+D:\БГУИР\ООТПиСП\Lab5\Plugin.GZipAdapter\obj\Debug\net10.0\Plugin.GZipAdapter.dll
+D:\БГУИР\ООТПиСП\Lab5\Plugin.GZipAdapter\obj\Debug\net10.0\refint\Plugin.GZipAdapter.dll
+D:\БГУИР\ООТПиСП\Lab5\Plugin.GZipAdapter\obj\Debug\net10.0\Plugin.GZipAdapter.pdb
+D:\БГУИР\ООТПиСП\Lab5\Plugin.GZipAdapter\obj\Debug\net10.0\ref\Plugin.GZipAdapter.dll

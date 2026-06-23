@@ -1,0 +1,11 @@
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Logger\bin\Debug\net10.0\Plugin.Logger.deps.json
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Logger\bin\Debug\net10.0\Plugin.Logger.dll
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Logger\bin\Debug\net10.0\Plugin.Logger.pdb
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Logger\obj\Debug\net10.0\Plugin.Logger.GeneratedMSBuildEditorConfig.editorconfig
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Logger\obj\Debug\net10.0\Plugin.Logger.AssemblyInfoInputs.cache
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Logger\obj\Debug\net10.0\Plugin.Logger.AssemblyInfo.cs
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Logger\obj\Debug\net10.0\Plugin.Logger.csproj.CoreCompileInputs.cache
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Logger\obj\Debug\net10.0\Plugin.Logger.dll
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Logger\obj\Debug\net10.0\refint\Plugin.Logger.dll
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Logger\obj\Debug\net10.0\Plugin.Logger.pdb
+D:\БГУИР\ООТПиСП\Lab5\Plugin.Logger\obj\Debug\net10.0\ref\Plugin.Logger.dll
